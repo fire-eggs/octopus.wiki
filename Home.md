@@ -49,12 +49,8 @@ A couple of indices later and viola! Much better!
 
 **Final Numbers**
 
+![Numbers](https://github.com/fire-eggs/octopus/blob/master/docs/img/Capture.PNG)
 
-Read     Write     Restore       DB Size
-Original: 180       10         420         174,000K
-SQLite, no indices: 60        20         ?? > 900!!
-SQLite, indices: 60        20         15           60,000K
-
-Running both versions, against the same disk, under the same 
+Timing in seconds. Running both versions, against the same disk, under the same 
 circumstances. About 760,000 POCOs involved.
 
